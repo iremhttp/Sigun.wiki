@@ -4,6 +4,7 @@
 3. <a href="#print">Print an Output</a>
 4. <a href="#assign">Assignment Operator</a>
 5. <a href="#arith">Arithmetic Operations</a>
+6. <a href="#list">List</a>
 
 <a name='start'/>
 
@@ -74,3 +75,8 @@ b != 30;
 b eşit değil 30;
 ```
 
+<a name='list'/>
+
+## List
+
+For lists, we used the name “liste”, but when initializing a list just as the assignment operator, we do not specify it as a list. Our lists are able to store more than one type of data and it is dynamic just like python list. This way we are hoping to create a list more like a basket where every type can enter, pop, and be used in different variations of an algorithm.
